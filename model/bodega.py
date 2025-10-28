@@ -1,3 +1,4 @@
+'''
 from contenedor import codigo
 import random
 
@@ -43,3 +44,5 @@ bodega.agregarContenedor(codigo, 0, 0)
 print("\n--- RESULTADOS ---")
 print(f"Último código generado: {codigo}") 
 print(f"Total de contenedores en inventario: {len(bodega.inventario)}")
+
+'''

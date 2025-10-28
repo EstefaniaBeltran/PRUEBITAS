@@ -1,7 +1,9 @@
 class Contenedor:
+    #costructor
     def __init__(self, codigo):
         self.codigo = codigo
 
-num_contenedores = 504
-for i in range (num_contenedores):
-    codigo = str(i+1).zfill(4)
+    # metodo para poder mostrarlo en el main
+    def __str__(self):
+        
+        return f"Contenedor {self.codigo} "
